@@ -6,6 +6,16 @@
 </p>
 
 <p align="center">
+  <a href="https://claude-hub.mahmoudustd.workers.dev/">
+    <img alt="Live Website" src="https://img.shields.io/badge/🌐%20Live%20Website-claude--hub.mahmoudustd.workers.dev-16a34a?style=for-the-badge">
+  </a>
+</p>
+
+<p align="center">
+  <strong>🔗 Live Hub: <a href="https://claude-hub.mahmoudustd.workers.dev/">https://claude-hub.mahmoudustd.workers.dev/</a></strong>
+</p>
+
+<p align="center">
   <img alt="Skills: Curated" src="https://img.shields.io/badge/Skills-Curated%20Directory-16a34a">
   <img alt="Compatible: Claude Code | Antigravity | Cursor" src="https://img.shields.io/badge/Works%20With-Claude%20Code%20%7C%20Antigravity%20%7C%20Cursor-0b1a10">
 </p>
